@@ -63,6 +63,11 @@ const Contact = () => {
           </div>
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">Message</label>
+            <input required type="text" placeholder="Subject"
+              className="w-full h-12 px-4 rounded-xl border border-input bg-background text-sm focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20 transition-smooth" />
+          </div>
+          <div>
+            <label className="text-sm font-medium text-foreground mb-2 block">Message</label>
             <textarea required rows={5} placeholder="Tell us how we can help..."
               className="w-full px-4 py-3 rounded-xl border border-input bg-background text-sm focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20 transition-smooth resize-none" />
           </div>
